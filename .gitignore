@@ -108,3 +108,5 @@ ENTERPRISE_DESIGN_SYSTEM.md
 # ==========================================
 docs/*.csv
 *.csv.gz
+
+backend/pytest_report_latest.txt
